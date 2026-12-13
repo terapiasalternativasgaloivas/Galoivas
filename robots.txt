@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://terapiasgaloivas.pages.dev/sitemap.xml
+
+Sitemap: https://terapiasalternativasgaloivas.pages.dev/sitemap.xml
