@@ -1,0 +1,2054 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Terapias Alternativas Galoivas | Terapias en San Carlos, Costa Rica
+    </title>
+    <meta
+      name="description"
+      content="Conoce Terapias Alternativas Galoivas en Pénjamo de Florencia, San Carlos. Terapia del lenguaje, habla y voz, prácticas complementarias y atención con cita previa."
+    />
+    <meta name="theme-color" content="#24432a" />
+    <meta
+      property="og:title"
+      content="Terapias Alternativas Galoivas | Terapias en San Carlos, Costa Rica"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Conoce Terapias Alternativas Galoivas en Pénjamo de Florencia, San Carlos. Terapia del lenguaje, habla y voz, prácticas complementarias y atención con cita previa."
+    />
+    <meta property="og:locale" content="es_CR" />
+    <meta
+      property="og:image"
+      content="https://terapiasalternativasgaloivas.pages.dev/assets/images/compartir.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Terapias Alternativas Galoivas. Terapias que transforman."
+    />
+    <link rel="canonical" href="https://terapiasalternativasgaloivas.pages.dev/" />
+    <meta property="og:url" content="https://terapiasalternativasgaloivas.pages.dev/" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/script.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Terapias Alternativas Galoivas",
+        "url": "https://terapiasalternativasgaloivas.pages.dev/",
+        "telephone": "+50661254101",
+        "slogan": "Terapias que transforman.",
+        "founder": {
+          "@type": "Person",
+          "name": "Cristhine Villalobos González"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Pénjamo de Florencia",
+          "addressLocality": "San Carlos",
+          "addressRegion": "Alajuela",
+          "addressCountry": "CR"
+        },
+        "openingHours": ["Mo-Sa 08:00-11:00", "Mo-Sa 13:00-17:00"],
+        "description": "Conoce Terapias Alternativas Galoivas en Pénjamo de Florencia, San Carlos. Terapia del lenguaje, habla y voz, prácticas complementarias y atención con cita previa."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#inicio">Saltar al contenido</a
+    ><svg aria-hidden="true" width="0" height="0" class="defs">
+      <symbol id="i-calendar-days" viewBox="0 0 24 24">
+        <path d="M8 2v3" />
+        <path d="M16 2v3" />
+        <rect x="3" y="3" width="18" height="18" rx="2" />
+        <path d="M3 9h18" />
+        <path d="M8 13h.01" />
+        <path d="M12 13h.01" />
+        <path d="M16 13h.01" />
+        <path d="M8 17h.01" />
+        <path d="M12 17h.01" />
+        <path d="M16 17h.01" />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+        />
+      </symbol>
+      <symbol id="i-speech" viewBox="0 0 24 24">
+        <path
+          d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.8 5.8 0 0 1 .029 2.758L2 20"
+        />
+        <path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" />
+        <path d="M17 15a3.5 3.5 0 0 0-.025-4.975" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="M12 5v14" />
+      </symbol>
+      <symbol id="i-flower-2" viewBox="0 0 24 24">
+        <path
+          d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1"
+        />
+        <circle cx="12" cy="8" r="2" />
+        <path d="M12 10v12" />
+        <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" />
+        <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" />
+      </symbol>
+      <symbol id="i-droplets" viewBox="0 0 24 24">
+        <path
+          d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05"
+        />
+        <path
+          d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"
+        />
+      </symbol>
+      <symbol id="i-magnet" viewBox="0 0 24 24">
+        <path d="m12 15 4 4" />
+        <path
+          d="M2.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l6.029-6.029a1 1 0 1 1 3 3l-6.029 6.029a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l6.365-6.367A1 1 0 0 0 8.716 4.282z"
+        />
+        <path d="m5 8 4 4" />
+      </symbol>
+      <symbol id="i-ear" viewBox="0 0 24 24">
+        <path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0" />
+        <path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4" />
+      </symbol>
+      <symbol id="i-footprints" viewBox="0 0 24 24">
+        <path
+          d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0"
+        />
+        <path
+          d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0"
+        />
+        <path d="M16 17h4" />
+        <path d="M4 13h4" />
+      </symbol>
+      <symbol id="i-waves" viewBox="0 0 24 24">
+        <path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" />
+        <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" />
+        <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" />
+      </symbol>
+      <symbol id="i-brain" viewBox="0 0 24 24">
+        <path d="M12 18V5" />
+        <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
+        <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" />
+        <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" />
+        <path d="M18 18a4 4 0 0 0 2-7.465" />
+        <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" />
+        <path d="M6 18a4 4 0 0 1-2-7.465" />
+        <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+      </symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24">
+        <path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" />
+        <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" />
+        <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" />
+        <path
+          d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"
+        />
+      </symbol>
+      <symbol id="i-book-heart" viewBox="0 0 24 24">
+        <path
+          d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+        />
+        <path
+          d="M8.62 9.8A2.25 2.25 0 1 1 12 6.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z"
+        />
+      </symbol>
+      <symbol id="i-rose" viewBox="0 0 24 24">
+        <path d="M17 10h-1a4 4 0 1 1 4-4v.534" />
+        <path
+          d="M17 6h1a4 4 0 0 1 1.42 7.74l-2.29.87a6 6 0 0 1-5.339-10.68l2.069-1.31"
+        />
+        <path
+          d="M4.5 17c2.8-.5 4.4 0 5.5.8s1.8 2.2 2.3 3.7c-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2"
+        />
+        <path d="M9.77 12C4 15 2 22 2 22" />
+        <circle cx="17" cy="8" r="2" />
+      </symbol>
+      <symbol id="i-paw-print" viewBox="0 0 24 24">
+        <circle cx="11" cy="4" r="2" />
+        <circle cx="18" cy="8" r="2" />
+        <circle cx="20" cy="16" r="2" />
+        <path
+          d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z"
+        />
+      </symbol>
+      <symbol id="i-feather" viewBox="0 0 24 24">
+        <path
+          d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z"
+        />
+        <path d="M16 8 2 22" />
+        <path d="M17.488 15H9" />
+      </symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+        <path d="M7 7h10v10" />
+        <path d="M7 17 17 7" />
+      </symbol>
+      <symbol id="i-messages-square" viewBox="0 0 24 24">
+        <path
+          d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"
+        />
+        <path
+          d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"
+        />
+      </symbol>
+      <symbol id="i-blocks" viewBox="0 0 24 24">
+        <path
+          d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"
+        />
+        <rect x="14" y="2" width="8" height="8" rx="1" />
+      </symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24">
+        <path d="M12 19v3" />
+        <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+        <rect x="9" y="2" width="6" height="13" rx="3" />
+      </symbol>
+      <symbol id="i-pill" viewBox="0 0 24 24">
+        <path
+          d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7"
+        />
+        <path d="m8.5 8.5 7 7" />
+      </symbol>
+      <symbol id="i-notebook-pen" viewBox="0 0 24 24">
+        <path
+          d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+        />
+        <path d="M2 6h4" />
+        <path d="M2 10h4" />
+        <path d="M2 14h4" />
+        <path d="M2 18h4" />
+        <path
+          d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+        />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path
+          d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+        />
+      </symbol>
+      <symbol id="i-heart-handshake" viewBox="0 0 24 24">
+        <path
+          d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"
+        />
+      </symbol>
+      <symbol id="i-sprout" viewBox="0 0 24 24">
+        <path
+          d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"
+        />
+        <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" />
+        <path d="M5 21h14" />
+      </symbol>
+      <symbol id="i-handshake" viewBox="0 0 24 24">
+        <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+        <path
+          d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"
+        />
+        <path d="m21 3 1 11h-2" />
+        <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+        <path d="M3 4h8" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2" />
+        <path d="M12 20v2" />
+        <path d="m4.93 4.93 1.41 1.41" />
+        <path d="m17.66 17.66 1.41 1.41" />
+        <path d="M2 12h2" />
+        <path d="M20 12h2" />
+        <path d="m6.34 17.66-1.41 1.41" />
+        <path d="m19.07 4.93-1.41 1.41" />
+      </symbol>
+      <symbol id="i-scale" viewBox="0 0 24 24">
+        <path d="M12 3v18" />
+        <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+        <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+        <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+        <path d="M7 21h10" />
+      </symbol>
+      <symbol id="i-gem" viewBox="0 0 24 24">
+        <path d="M10.5 3 8 9l4 13 4-13-2.5-6" />
+        <path
+          d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z"
+        />
+        <path d="M2 9h20" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 5h16" />
+        <path d="M4 12h16" />
+        <path d="M4 19h16" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 5v14" />
+        <path d="m19 12-7 7-7-7" />
+      </symbol>
+      <symbol id="i-clock-3" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6h4" />
+      </symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24">
+        <path
+          d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"
+        />
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24">
+        <path
+          d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"
+        />
+      </symbol>
+      <symbol id="i-tiktok" viewBox="0 0 24 24">
+        <path
+          d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"
+        />
+      </symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24">
+        <path
+          d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+        />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+        />
+      </symbol>
+      <symbol id="i-map" viewBox="0 0 24 24">
+        <path
+          d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"
+        />
+        <path d="M15 5.764v15" />
+        <path d="M9 3.236v15" />
+      </symbol>
+      <symbol id="i-navigation" viewBox="0 0 24 24">
+        <path
+          d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"
+        />
+      </symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </symbol>
+    </svg>
+    <header>
+      <div class="bar">
+        <a href="#inicio" class="logo"
+          ><img
+            width="1088"
+            height="1125"
+            src="assets/images/logo.webp"
+            alt="Terapias Alternativas Galoivas" /></a
+        ><button
+          id="menu"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Menú de navegación"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg
+          ><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+        </button>
+        <nav id="nav" aria-label="Principal">
+          <a href="#inicio">Inicio</a><a href="#horario">Horario</a
+          ><a href="#sobre">Sobre Galoivas</a
+          ><a href="#profesional">Profesional</a
+          ><a href="#servicios">Servicios</a
+          ><a href="#valores">Propósito y valores</a
+          ><a href="#consejos">Consejos</a><a href="#redes">Redes sociales</a
+          ><a href="#contacto">Contacto</a>
+        </nav>
+        <a
+          href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Terapias%20Alternativas%20Galoivas."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn"
+          ><svg class="icon" aria-hidden="true">
+            <use href="#i-calendar-days" /></svg
+          >Agenda tu cita</a
+        >
+      </div>
+    </header>
+    <main>
+      <section id="inicio">
+        <img
+          class="hero"
+          src="assets/images/cosmos.webp"
+          alt=""
+          width="1536"
+          height="1024"
+          fetchpriority="high"
+        />
+        <div class="wrap">
+          <div class="copy">
+            <h1>Terapias Alternativas <span>Galoivas</span></h1>
+            <div class="script">Terapias que transforman.</div>
+            <p>
+              Un espacio de atención profesional, acompañamiento y bienestar,
+              donde cada persona es escuchada y respetada desde su
+              individualidad.
+            </p>
+            <p>
+              Descubre nuestros servicios y encuentra un espacio para tu
+              cuidado, crecimiento y bienestar personal.
+            </p>
+            <div class="actions">
+              <a
+                href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Terapias%20Alternativas%20Galoivas."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-calendar-days" /></svg
+                >Agenda tu cita</a
+              ><a href="#servicios" class="btn outline"
+                >Conoce nuestros servicios
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow-down" /></svg
+              ></a>
+            </div>
+            <div class="note">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-clock-3" /></svg
+              >Atención exclusivamente con cita previa.
+            </div>
+          </div>
+        </div>
+        <svg
+          class="wave"
+          viewBox="0 0 1440 70"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path d="M0 44Q320 0 800 38T1440 0V70H0Z" />
+        </svg>
+      </section>
+      <section id="horario">
+        <div class="wrap hours">
+          <div>
+            <h2>Horario de atención</h2>
+            <p>
+              Atención exclusivamente con cita previa.<br />Reserva tu espacio
+              con anticipación para recibir una atención personalizada.
+            </p>
+          </div>
+          <div class="week">
+            <div>
+              <b>Lunes a sábado</b><span>8:00 a. m. – 11:00 a. m.<br>1:00 p. m. – 5:00 p. m.</span>
+            </div>
+            <div><b>Domingo</b><span>Cerrado</span></div>
+          </div>
+          <a
+            href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Terapias%20Alternativas%20Galoivas."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-calendar-days" /></svg
+            >Agenda tu cita</a
+          >
+        </div>
+      </section>
+      <section id="sobre">
+        <div class="wrap">
+          <div class="split">
+            <div>
+              <div class="tag">Sobre Galoivas · Nuestra historia</div>
+              <h2>Todo comenzó con una pequeña semilla.</h2>
+              <p>
+                Terapias Alternativas Galoivas nació de la inquietud de ampliar
+                los conocimientos y encontrar nuevas herramientas que
+                complementaran el ejercicio profesional de la terapia del
+                lenguaje, habla y voz.
+              </p>
+              <p>
+                El primer paso fue la formación en terapia floral, una
+                experiencia que abrió las puertas a nuevas formas de
+                acompañamiento y bienestar. Lo que inicialmente surgió como un
+                complemento profesional se convirtió, con el tiempo, en una
+                pasión por el aprendizaje y el servicio a los demás.
+              </p>
+            </div>
+            <div>
+              <p>
+                Cada experiencia, cada nueva formación y cada persona que
+                depositó su confianza en este proyecto contribuyeron al
+                crecimiento de Galoivas.
+              </p>
+              <p>
+                Hoy, Galoivas reúne diferentes servicios terapéuticos y
+                prácticas complementarias en un espacio que busca brindar una
+                atención humana, cercana y respetuosa.
+              </p>
+              <p>
+                Su historia continúa construyéndose con la misma vocación que le
+                dio origen: aprender, acompañar y servir.
+              </p>
+              <p class="script">
+                Una pequeña semilla que creció con amor, vocación y propósito.
+              </p>
+            </div>
+          </div>
+          <div class="split family">
+            <div class="tree">
+              <img
+                src="assets/images/raices.svg"
+                loading="lazy"
+                width="520"
+                height="440"
+                alt="Árbol familiar de Galoivas"
+              />
+              <div class="kids">
+                <span><b>GA</b>Gabriel</span><span><b>LO</b>Loren</span
+                ><span><b>IVA</b>Ivanna</span>
+              </div>
+              <div class="parents">Lorena <span>Asdrúbal</span></div>
+            </div>
+            <div>
+              <div class="tag">El significado de Galoivas</div>
+              <h2>Un nombre que nace del amor.</h2>
+              <p>
+                Galoivas es mucho más que un nombre. Representa las raíces, la
+                historia y el amor familiar de su fundadora.
+              </p>
+              <p>
+                Su significado nace de la unión de los nombres de sus tres
+                hijos: Gabriel, Loren e Ivanna.
+              </p>
+              <p>
+                También guarda la esencia y el amor de sus padres, Lorena y
+                Asdrúbal, quienes forman parte fundamental de su historia.
+              </p>
+              <p>
+                Galoivas es un homenaje a las personas que han inspirado su
+                camino, a los vínculos que le dan fortaleza y a los sueños que
+                la motivan a continuar creciendo.
+              </p>
+              <div class="script">Mi familia, mi raíz y mi sueño.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="profesional">
+        <div class="wrap split">
+          <div class="portrait"><img src="assets/images/cristhine.webp" width="1024" height="1535" loading="lazy" alt="Dra. Cristhine Villalobos González, fundadora de Terapias Alternativas Galoivas">
+            <blockquote class="script">
+              Mi familia en el nombre, mi vocación en las manos y mi corazón en
+              cada proyecto.
+            </blockquote>
+          </div>
+          <div>
+            <div class="tag">Conoce a la profesional</div>
+            <h2>Dra. Cristhine Villalobos González</h2>
+            <strong
+              >Terapeuta del lenguaje, habla y voz | Terapeuta holística</strong
+            >
+            <p>
+              Soy una mujer de sueños, iniciativas y vocación de servicio. Me
+              apasiona aprender, asumir nuevos retos y encontrar oportunidades
+              para contribuir al bienestar de las personas.
+            </p>
+            <p>
+              Mi trayectoria profesional comenzó en el área de terapia del
+              lenguaje, habla y voz. Con el tiempo, nació en mí el interés por
+              ampliar mis conocimientos e incorporar nuevas herramientas que
+              complementaran mi profesión.
+            </p>
+            <p>
+              La terapia floral fue el inicio de una etapa de crecimiento que me
+              permitió explorar diferentes prácticas complementarias y descubrir
+              nuevas perspectivas de acompañamiento.
+            </p>
+            <p>
+              De ese proceso nació Terapias Alternativas Galoivas, un proyecto
+              que reúne mi vocación profesional, mi deseo de continuar
+              aprendiendo y el amor por mi familia.
+            </p>
+            <p>
+              Creo en la importancia de escuchar, respetar la individualidad de
+              cada persona y brindar una atención cercana y responsable.
+            </p>
+            <p>
+              Galoivas representa una parte esencial de quien soy: una mujer que
+              cree en las oportunidades, que no deja de aprender y que encuentra
+              en el servicio a los demás una razón para seguir creciendo.
+            </p>
+            <strong>Dra. Cristhine Villalobos González</strong><br />Fundadora
+            de Terapias Alternativas Galoivas.
+          </div>
+        </div>
+      </section>
+      <section id="servicios">
+        <div class="wrap center">
+          <h2>Nuestros servicios</h2>
+          <p>
+            En Terapias Alternativas Galoivas ofrecemos diferentes espacios de
+            atención, acompañamiento y bienestar, respetando las necesidades,
+            experiencias y procesos individuales de cada persona.
+          </p>
+          <p>
+            Descubre nuestros servicios y encuentra el espacio que mejor se
+            adapte a tus necesidades.
+          </p>
+          <div class="filters" role="group" aria-label="Categorías">
+            <button aria-pressed="true" aria-controls="servicesgroup0">
+              Lenguaje y comunicación</button
+            ><button aria-pressed="false" aria-controls="servicesgroup1">
+              Terapias complementarias y bienestar</button
+            ><button aria-pressed="false" aria-controls="servicesgroup2">
+              Bienestar espiritual y autoconocimiento
+            </button>
+          </div>
+          <div class="panel" id="servicesgroup0">
+            <details id="services-1" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-speech" /></svg></span
+                ><span class="title">Terapia del lenguaje, habla y voz</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Servicio profesional orientado a la evaluación, intervención y
+                  rehabilitación de alteraciones del lenguaje, habla, voz y
+                  comunicación en niños, adolescentes, adultos y personas
+                  adultas mayores.
+                </p>
+                <p>
+                  Mediante estrategias terapéuticas y ejercicios personalizados,
+                  se busca desarrollar, fortalecer o recuperar las habilidades
+                  comunicativas y las funciones orofaciales, favoreciendo la
+                  autonomía, la participación social y la calidad de vida.
+                </p>
+                <h3>¿A quién puede ayudar?</h3>
+                <ul>
+                  <li>
+                    <strong>Retraso del lenguaje:</strong> dificultades en la
+                    adquisición y desarrollo del lenguaje.
+                  </li>
+                  <li>
+                    <strong>Dislalia:</strong> dificultades en la pronunciación
+                    de determinados sonidos.
+                  </li>
+                  <li>
+                    <strong>Disglosia:</strong> alteraciones del habla
+                    relacionadas con condiciones anatómicas de los órganos
+                    bucofonatorios.
+                  </li>
+                  <li>
+                    <strong>Disartria:</strong> dificultades en el habla
+                    asociadas con alteraciones del control muscular.
+                  </li>
+                  <li>
+                    <strong>Apraxia del habla:</strong> dificultades para
+                    planificar y coordinar los movimientos necesarios para
+                    hablar.
+                  </li>
+                  <li>
+                    <strong>Ataxia:</strong> alteraciones de la coordinación
+                    motora que pueden afectar el habla.
+                  </li>
+                  <li>
+                    <strong>Afasia:</strong> dificultades para comprender o
+                    expresar el lenguaje como consecuencia de una lesión
+                    cerebral.
+                  </li>
+                  <li>
+                    <strong>Disfemia o tartamudez:</strong> alteraciones en la
+                    fluidez del habla.
+                  </li>
+                  <li>
+                    <strong>Disfonía:</strong> alteraciones en la calidad,
+                    intensidad o tono de la voz.
+                  </li>
+                  <li>
+                    <strong>Afonía:</strong> pérdida total o casi total de la
+                    voz.
+                  </li>
+                  <li>
+                    <strong>Parálisis facial:</strong> alteraciones de la
+                    movilidad facial que pueden afectar la articulación y las
+                    funciones orofaciales.
+                  </li>
+                  <li>
+                    <strong>Alteraciones miofuncionales orofaciales:</strong>
+                    dificultades relacionadas con la musculatura y las funciones
+                    de la boca y el rostro.
+                  </li>
+                  <li>
+                    <strong>Trastornos del neurodesarrollo:</strong>
+                    dificultades comunicativas asociadas con diferentes
+                    condiciones del desarrollo.
+                  </li>
+                  <li>
+                    <strong>Secuelas de accidentes cerebrovasculares:</strong>
+                    alteraciones del lenguaje, habla y comunicación posteriores
+                    a un evento cerebrovascular.
+                  </li>
+                  <li>
+                    <strong>Enfermedades neurodegenerativas:</strong>
+                    dificultades comunicativas asociadas con condiciones como el
+                    Parkinson, entre otras.
+                  </li>
+                  <li>Dificultades de comprensión y expresión verbal.</li>
+                  <li>
+                    Otras alteraciones del lenguaje, habla, voz y comunicación.
+                  </li>
+                </ul>
+                <p>
+                  Cada proceso terapéutico se adapta a las necesidades,
+                  características y objetivos individuales de la persona,
+                  promoviendo el desarrollo de sus capacidades comunicativas.
+                </p>
+                <p class="script">
+                  Comunicar es mucho más que hablar: es expresar, comprender y
+                  conectar con los demás.
+                </p>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20la%20terapia%20del%20lenguaje%2C%20habla%20y%20voz%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+          </div>
+          <div class="panel" id="servicesgroup1" hidden>
+            <details id="services-2" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-flower-2" /></svg></span
+                ><span class="title">Terapia floral</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica complementaria que utiliza esencias florales
+                  seleccionadas de acuerdo con las experiencias y necesidades
+                  emocionales de cada persona, dentro de un proceso de escucha,
+                  reflexión y autocuidado.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que atraviesan momentos de estrés.</li>
+                  <li>
+                    Personas que experimentan preocupaciones o inseguridad.
+                  </li>
+                  <li>
+                    Personas que enfrentan cambios importantes en su vida.
+                  </li>
+                  <li>Personas que atraviesan procesos de duelo.</li>
+                  <li>
+                    Personas que desean dedicar tiempo a su bienestar emocional.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20la%20terapia%20floral%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-3" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-droplets" /></svg></span
+                ><span class="title">Terapia homeopática</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica alternativa que utiliza preparados elaborados
+                  mediante procesos de dilución, siguiendo un enfoque
+                  individualizado que considera las características y
+                  experiencias de cada persona.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>
+                    Personas interesadas en conocer prácticas alternativas de
+                    bienestar.
+                  </li>
+                  <li>
+                    Personas que buscan un espacio de atención individualizada.
+                  </li>
+                  <li>
+                    Personas que desean explorar opciones complementarias de
+                    autocuidado junto con su atención médica habitual.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20la%20terapia%20homeop%C3%A1tica%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-4" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-magnet" /></svg></span
+                ><span class="title">Biomagnetismo</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica alternativa que consiste en colocar imanes en
+                  diferentes puntos del cuerpo, siguiendo una metodología
+                  tradicional basada en teorías de equilibrio corporal.
+                </p>
+                <p>
+                  La sesión se desarrolla en un ambiente tranquilo, dedicado al
+                  descanso y al cuidado personal.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que experimentan cansancio cotidiano.</li>
+                  <li>Personas que buscan espacios de descanso.</li>
+                  <li>
+                    Personas que desean desconectarse de las exigencias diarias.
+                  </li>
+                  <li>
+                    Personas interesadas en prácticas complementarias de
+                    bienestar corporal.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Biomagnetismo%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-5" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-ear" /></svg></span
+                ><span class="title">Auriculoterapia</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Técnica complementaria que consiste en estimular puntos
+                  específicos de la oreja mediante semillas, presión u otros
+                  instrumentos especializados.
+                </p>
+                <p>
+                  Se utiliza como práctica complementaria en diferentes procesos
+                  de bienestar físico y emocional.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que experimentan estrés o tensión cotidiana.</li>
+                  <li>
+                    Personas que buscan opciones complementarias para el manejo
+                    del dolor, previa valoración cuando corresponda.
+                  </li>
+                  <li>
+                    Personas interesadas en mejorar sus hábitos de descanso.
+                  </li>
+                  <li>
+                    Personas que desean incorporar técnicas de relajación a su
+                    rutina.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Auriculoterapia%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-6" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-footprints" /></svg></span
+                ><span class="title">Reflexología podal</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Técnica manual que consiste en aplicar presión y realizar
+                  movimientos específicos en diferentes zonas de los pies,
+                  creando una experiencia de relajación, descanso y comodidad
+                  corporal.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que permanecen muchas horas de pie.</li>
+                  <li>Personas que experimentan cansancio en los pies.</li>
+                  <li>Personas con jornadas laborales exigentes.</li>
+                  <li>Personas que acumulan tensión corporal.</li>
+                  <li>
+                    Personas que necesitan un momento de descanso y desconexión.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Reflexolog%C3%ADa%20podal%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-7" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-waves" /></svg></span
+                ><span class="title">Desintoxicación iónica</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica complementaria que consiste en sumergir los pies en
+                  agua mientras se utiliza un dispositivo iónico, en un ambiente
+                  dedicado al descanso y al bienestar personal.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>
+                    Personas que experimentan cansancio después de sus
+                    actividades cotidianas.
+                  </li>
+                  <li>Personas que buscan momentos de relajación.</li>
+                  <li>
+                    Personas que desean incorporar espacios de autocuidado a su
+                    rutina.
+                  </li>
+                  <li>
+                    Personas interesadas en experiencias complementarias de
+                    bienestar corporal.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Desintoxicaci%C3%B3n%20i%C3%B3nica%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-8" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-brain" /></svg></span
+                ><span class="title">Biodescodificación energética</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica alternativa centrada en la exploración de
+                  experiencias personales, emociones, creencias y patrones de
+                  comportamiento mediante espacios de conversación,
+                  introspección y reflexión.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que atraviesan conflictos emocionales.</li>
+                  <li>
+                    Personas que identifican patrones repetitivos en sus
+                    relaciones.
+                  </li>
+                  <li>
+                    Personas que desean reflexionar sobre experiencias del
+                    pasado.
+                  </li>
+                  <li>
+                    Personas que enfrentan cambios personales o familiares.
+                  </li>
+                  <li>
+                    Personas interesadas en profundizar en su autoconocimiento.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Biodescodificaci%C3%B3n%20energ%C3%A9tica%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-9" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-hand" /></svg></span
+                ><span class="title">Barras de Access</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica complementaria que consiste en tocar suavemente 32
+                  puntos específicos de la cabeza, creando un espacio de
+                  tranquilidad, descanso y desconexión de las preocupaciones
+                  cotidianas.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que experimentan sobrecarga mental.</li>
+                  <li>Personas con rutinas exigentes.</li>
+                  <li>
+                    Personas que sienten dificultad para desconectarse de sus
+                    preocupaciones.
+                  </li>
+                  <li>Personas que buscan momentos de tranquilidad.</li>
+                  <li>
+                    Personas que desean dedicar tiempo a su bienestar personal.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Barras%20de%20Access%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+          </div>
+          <div class="panel" id="servicesgroup2" hidden>
+            <details id="services-10" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-book-heart" /></svg></span
+                ><span class="title">Registros akáshicos angelicales</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica espiritual basada en la creencia de una memoria
+                  energética vinculada con las experiencias y el recorrido
+                  espiritual de cada persona.
+                </p>
+                <p>
+                  Ofrece un espacio de introspección y reflexión desde una
+                  perspectiva de conexión espiritual.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>
+                    Personas que atraviesan etapas de transformación personal.
+                  </li>
+                  <li>
+                    Personas que buscan reflexionar sobre su propósito de vida.
+                  </li>
+                  <li>
+                    Personas que desean explorar sus experiencias desde una
+                    perspectiva espiritual.
+                  </li>
+                  <li>Personas interesadas en el autoconocimiento.</li>
+                  <li>
+                    Personas que buscan fortalecer su conexión espiritual.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Registros%20ak%C3%A1shicos%20angelicales%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-11" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-rose" /></svg></span
+                ><span class="title">Sanación con rosas</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica espiritual que incorpora el simbolismo de las rosas
+                  como parte de experiencias de meditación, reflexión y conexión
+                  personal.
+                </p>
+                <p>
+                  Se desarrolla en un ambiente de tranquilidad, orientado al
+                  reconocimiento de las emociones y al cuidado interior.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>
+                    Personas que atraviesan momentos emocionalmente difíciles.
+                  </li>
+                  <li>
+                    Personas que enfrentan procesos de duelo o separación.
+                  </li>
+                  <li>
+                    Personas que desean reflexionar sobre experiencias
+                    dolorosas.
+                  </li>
+                  <li>Personas interesadas en fortalecer su amor propio.</li>
+                  <li>Personas que buscan espacios de conexión interior.</li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Sanaci%C3%B3n%20con%20rosas%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-12" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-paw-print" /></svg></span
+                ><span class="title">Mediumnidad animal</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica espiritual basada en la creencia de una conexión
+                  intuitiva con los animales, centrada en el significado
+                  emocional y espiritual del vínculo entre las personas y sus
+                  mascotas.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>
+                    Personas que desean explorar el vínculo emocional con sus
+                    mascotas.
+                  </li>
+                  <li>
+                    Personas que atraviesan el duelo por la pérdida de un
+                    animal.
+                  </li>
+                  <li>
+                    Personas que buscan un espacio de reflexión ante la
+                    despedida de una mascota.
+                  </li>
+                  <li>
+                    Personas interesadas en explorar su relación con los
+                    animales desde una perspectiva espiritual.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Mediumnidad%20animal%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+            <details id="services-13" name="services">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-feather" /></svg></span
+                ><span class="title">Reiki angelical</span
+                ><span class="more"
+                  ><span>Conoce más</span><span>Cerrar</span></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Práctica espiritual que combina elementos del reiki con
+                  creencias relacionadas con la energía y la conexión angelical.
+                </p>
+                <p>
+                  La sesión se desarrolla en un ambiente de tranquilidad y
+                  recogimiento, mediante posiciones de las manos y espacios de
+                  relajación.
+                </p>
+                <h3>¿Para quién está orientada?</h3>
+                <ul>
+                  <li>Personas que experimentan estrés cotidiano.</li>
+                  <li>Personas que atraviesan etapas de cambio personal.</li>
+                  <li>Personas que buscan momentos de paz y tranquilidad.</li>
+                  <li>Personas interesadas en su crecimiento espiritual.</li>
+                  <li>
+                    Personas que desean dedicar tiempo a su bienestar emocional
+                    y personal.
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Reiki%20angelical%20de%20Terapias%20Alternativas%20Galoivas."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  ><svg class="icon brand" aria-hidden="true">
+                    <use href="#i-whatsapp" /></svg
+                  >Consultar por WhatsApp</a
+                >
+              </div>
+            </details>
+          </div>
+          <h3>Tu bienestar comienza contigo.</h3>
+          <p>
+            Cada persona tiene su propia historia, sus propias necesidades y su
+            propio camino. En Galoivas encontrarás un espacio de escucha,
+            respeto y acompañamiento.
+          </p>
+          <p>
+            Agenda tu cita y descubre nuestros servicios.<br />Atención
+            exclusivamente con cita previa.
+          </p>
+          <a
+            href="https://wa.me/50661254101?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Terapias%20Alternativas%20Galoivas."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-calendar-days" /></svg
+            >Agenda tu cita</a
+          >
+          <aside>
+            <strong>Información importante</strong> Las prácticas alternativas,
+            complementarias y espirituales se ofrecen como espacios de bienestar
+            y acompañamiento. No sustituyen la atención médica, psicológica o
+            veterinaria.
+          </aside>
+        </div>
+      </section>
+      <section id="valores">
+        <div class="wrap center">
+          <div class="tag">Propósito y valores</div>
+          <h2>Nuestro propósito</h2>
+          <p>
+            Acompañar a cada persona en su camino hacia el bienestar, el
+            desarrollo y el crecimiento personal, mediante una atención cercana,
+            humana y respetuosa.
+          </p>
+          <p>
+            Buscamos ofrecer un espacio de confianza donde cada persona pueda
+            sentirse escuchada, comprendida y acompañada, respetando sus
+            necesidades, experiencias y ritmo individual.
+          </p>
+          <h3>Nuestros valores</h3>
+          <div class="values">
+            <article>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-heart-handshake" />
+              </svg>
+              <h3>Empatía</h3>
+              <p>
+                Comprender las necesidades y experiencias de cada persona desde
+                una perspectiva humana y sensible.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-sprout" />
+              </svg>
+              <h3>Respeto</h3>
+              <p>
+                Reconocer la individualidad, las decisiones, las creencias y los
+                procesos personales de quienes confían en nosotros.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-handshake" />
+              </svg>
+              <h3>Compromiso</h3>
+              <p>
+                Brindar una atención responsable y mantener una disposición
+                constante hacia el aprendizaje y la mejora profesional.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true"><use href="#i-sun" /></svg>
+              <h3>Calidez humana</h3>
+              <p>
+                Ofrecer un ambiente acogedor donde las personas se sientan
+                escuchadas, valoradas y acompañadas.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true"><use href="#i-scale" /></svg>
+              <h3>Responsabilidad</h3>
+              <p>
+                Actuar con prudencia, ética y conciencia de los alcances de cada
+                servicio.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true"><use href="#i-gem" /></svg>
+              <h3>Honestidad</h3>
+              <p>
+                Comunicar de manera clara y transparente las características de
+                los servicios ofrecidos.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true"><use href="#i-lock" /></svg>
+              <h3>Confidencialidad</h3>
+              <p>
+                Respetar la privacidad y manejar responsablemente la información
+                compartida durante la atención.
+              </p>
+            </article>
+            <article>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-flower-2" />
+              </svg>
+              <h3>Bienestar integral</h3>
+              <p>
+                Promover una perspectiva de autocuidado que reconozca las
+                dimensiones físicas, emocionales, comunicativas y personales del
+                bienestar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="consejos">
+        <div class="wrap center">
+          <div class="tag">Consejos y bienestar</div>
+          <h2>Pequeñas acciones, grandes cambios.</h2>
+          <p>
+            El bienestar también se construye fuera de nuestras sesiones.
+            Descubre recomendaciones para cuidar tu comunicación, comprender tus
+            emociones y fortalecer tus hábitos de autocuidado.
+          </p>
+          <div class="filters" role="group" aria-label="Categorías">
+            <button aria-pressed="true" aria-controls="tipsgroup0">
+              Lenguaje y comunicación</button
+            ><button aria-pressed="false" aria-controls="tipsgroup1">
+              Bienestar físico</button
+            ><button aria-pressed="false" aria-controls="tipsgroup2">
+              Bienestar emocional</button
+            ><button aria-pressed="false" aria-controls="tipsgroup3">
+              Autoconocimiento y espiritualidad
+            </button>
+          </div>
+          <div class="panel" id="tipsgroup0">
+            <details id="tips-1" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-messages-square" /></svg></span
+                ><span class="title">Corrige sin generar presión</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Si tu hijo pronuncia una palabra incorrectamente, repítela de
+                  manera adecuada dentro de una conversación natural.
+                </p>
+                <p>
+                  Por ejemplo, si dice «quero aba», puedes responder: «¿Quieres
+                  agua?».
+                </p>
+                <p>
+                  Así le proporcionas un modelo correcto sin convertir la
+                  conversación en una evaluación constante.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-1"
+                  >Terapia del lenguaje, habla y voz
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-2" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-blocks" /></svg></span
+                ><span class="title"
+                  >Estimula el lenguaje durante las actividades cotidianas</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Aprovecha momentos como preparar alimentos, ordenar juguetes o
+                  realizar compras para nombrar objetos, describir sus
+                  características y formular preguntas sencillas.
+                </p>
+                <p>
+                  Estas experiencias favorecen el desarrollo del vocabulario y
+                  la comprensión.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-1"
+                  >Terapia del lenguaje, habla y voz
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-3" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-mic" /></svg></span
+                ><span class="title"
+                  >Protege tu voz durante la jornada laboral</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Si utilizas tu voz constantemente, realiza pausas vocales,
+                  evita hablar por encima del ruido ambiental y mantén una
+                  hidratación adecuada.
+                </p>
+                <p>
+                  Si la ronquera persiste durante varias semanas, solicita una
+                  valoración profesional.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-1"
+                  >Terapia del lenguaje, habla y voz
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-4" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-ear" /></svg></span
+                ><span class="title"
+                  >Respeta el ritmo de comunicación de los demás</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Cuando una persona presenta dificultades para expresarse,
+                  evita terminar sus frases o apresurar sus respuestas.
+                </p>
+                <p>
+                  Escucha con atención y concéntrate en el mensaje que desea
+                  transmitir.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-1"
+                  >Terapia del lenguaje, habla y voz
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+          </div>
+          <div class="panel" id="tipsgroup1" hidden>
+            <details id="tips-5" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-magnet" /></svg></span
+                ><span class="title"
+                  >Informa sobre tus dispositivos médicos antes de una sesión
+                  con imanes</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Si utilizas marcapasos, bombas de insulina u otros
+                  dispositivos médicos, informa a la profesional y consulta con
+                  tu médico antes de considerar una sesión de biomagnetismo.
+                </p>
+                <p>
+                  Los imanes pueden interferir con determinados dispositivos.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-4"
+                  >Biomagnetismo
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-6" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-ear" /></svg></span
+                ><span class="title"
+                  >Cuida tus orejas después de una sesión de
+                  auriculoterapia</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Si se utilizan semillas o adhesivos auriculares, sigue las
+                  indicaciones de cuidado.
+                </p>
+                <p>
+                  Evita manipularlos excesivamente y retíralos si aparece
+                  irritación, dolor o enrojecimiento importante.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-5"
+                  >Auriculoterapia
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-7" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-footprints" /></svg></span
+                ><span class="title"
+                  >Dale a tus pies el descanso que necesitan</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Si permaneces muchas horas de pie, realiza movimientos suaves
+                  con los tobillos y utiliza calzado cómodo.
+                </p>
+                <p>
+                  Un masaje ligero puede proporcionar una sensación de descanso,
+                  siempre que no existan lesiones, inflamación inexplicable o
+                  contraindicaciones médicas.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-6"
+                  >Reflexología podal
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-8" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-waves" /></svg></span
+                ><span class="title">Dedica tiempo al cuidado de tus pies</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Mantener una adecuada higiene de los pies, utilizar calzado
+                  cómodo y reservar momentos de descanso son hábitos que
+                  contribuyen al bienestar cotidiano.
+                </p>
+                <p>
+                  Antes de participar en una sesión de baño iónico, informa
+                  sobre cualquier condición médica relevante y verifica que no
+                  existan heridas abiertas o infecciones.
+                </p>
+                <p>
+                  El cambio de color del agua durante una sesión no demuestra la
+                  eliminación de toxinas del organismo.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-7"
+                  >Desintoxicación iónica
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-9" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-pill" /></svg></span
+                ><span class="title"
+                  >Consulta antes de combinar productos y tratamientos</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Informa a tu médico o farmacéutico sobre cualquier producto
+                  homeopático que utilices.
+                </p>
+                <p>
+                  Algunos preparados pueden contener ingredientes activos. Nunca
+                  suspendas un tratamiento médico prescrito para sustituirlo por
+                  una práctica alternativa.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-3"
+                  >Terapia homeopática
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+          </div>
+          <div class="panel" id="tipsgroup2" hidden>
+            <details id="tips-10" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-notebook-pen" /></svg></span
+                ><span class="title">Aprende a identificar tus emociones</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Cuando experimentes malestar emocional, intenta reconocer si
+                  se trata de tristeza, frustración, miedo, enojo o
+                  preocupación.
+                </p>
+                <p>
+                  Registrar estas emociones y las situaciones que las acompañan
+                  puede ayudarte a comprender mejor lo que estás viviendo.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-2"
+                  >Terapia floral
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-11" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-brain" /></svg></span
+                ><span class="title"
+                  >Reflexiona sobre tus patrones emocionales</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Identifica aquellas situaciones en las que sueles reaccionar
+                  de manera similar.
+                </p>
+                <p>
+                  Pregúntate qué ocurrió, qué sentiste y qué podrías hacer de
+                  manera diferente.
+                </p>
+                <p>
+                  Este ejercicio favorece la reflexión personal y el
+                  autoconocimiento.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-8"
+                  >Biodescodificación energética
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-12" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-moon" /></svg></span
+                ><span class="title">Prepara tu mente para el descanso</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Antes de acostarte, escribe las tareas pendientes y las
+                  preocupaciones que ocupan tu atención.
+                </p>
+                <p>
+                  Reduce las interrupciones y reserva unos minutos para
+                  descansar sin sentir la obligación de resolverlo todo
+                  inmediatamente.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-9"
+                  >Barras de Access
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+          </div>
+          <div class="panel" id="tipsgroup3" hidden>
+            <details id="tips-13" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-book-heart" /></svg></span
+                ><span class="title"
+                  >Establece una intención para tus espacios de reflexión</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Antes de participar en una práctica espiritual, identifica qué
+                  aspecto de tu vida deseas explorar.
+                </p>
+                <p>
+                  Puedes escribir una pregunta, una preocupación o una intención
+                  personal.
+                </p>
+                <p>
+                  Considera estas experiencias como oportunidades de reflexión y
+                  autoconocimiento.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-10"
+                  >Registros akáshicos angelicales
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-14" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-rose" /></svg></span
+                ><span class="title"
+                  >Crea un espacio personal de tranquilidad</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Elige un lugar cómodo, reduce las distracciones y utiliza
+                  elementos que tengan un significado especial para ti, como
+                  flores o música suave.
+                </p>
+                <p>
+                  Dedica unos minutos a respirar, reflexionar y reconocer tus
+                  emociones, respetando siempre tus propias creencias.
+                </p>
+                <strong>Servicios relacionados</strong
+                ><a class="related" href="#services-11"
+                  >Sanación con rosas
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg></a
+                ><a class="related" href="#services-13"
+                  >Reiki angelical
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="tips-15" name="tips">
+              <summary>
+                <span class="badge"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-paw-print" /></svg></span
+                ><span class="title"
+                  >Fortalece el vínculo con tu mascota mediante la
+                  observación</span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-plus" />
+                </svg>
+              </summary>
+              <div class="body">
+                <p>
+                  Presta atención a su lenguaje corporal, hábitos, necesidades y
+                  cambios de comportamiento.
+                </p>
+                <p>
+                  Comparte momentos de juego y descanso respetando su espacio.
+                </p>
+                <p>
+                  Si notas alteraciones en su salud o conducta, consulta a un
+                  profesional veterinario.
+                </p>
+                <strong>Servicio relacionado</strong
+                ><a class="related" href="#services-12"
+                  >Mediumnidad animal
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-up-right" /></svg
+                ></a>
+              </div>
+            </details>
+          </div>
+          <p>
+            Estas recomendaciones tienen una finalidad educativa y de
+            autocuidado. No sustituyen la valoración ni el tratamiento de
+            profesionales de la salud.
+          </p>
+          <div class="script">
+            Cada pequeño paso cuenta en el camino hacia tu bienestar.
+          </div>
+        </div>
+      </section>
+      <section id="redes">
+        <div class="wrap center">
+          <h2>Conecta con Galoivas.</h2>
+          <p>
+            Forma parte de nuestra comunidad y descubre contenidos relacionados
+            con nuestros servicios, el autocuidado y el bienestar.
+          </p>
+          <div class="actions">
+            <a
+              href="https://www.facebook.com/share/1H1quLmJ1R/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social"
+              aria-label="Facebook"
+              ><svg class="icon brand" aria-hidden="true">
+                <use href="#i-facebook" /></svg
+              >Facebook</a
+            ><a
+              href="https://www.instagram.com/terapiasalternativasgaloivas?cnvx=NmhscWpybHp6cjVs&amp;utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social"
+              aria-label="Instagram"
+              ><svg class="icon brand" aria-hidden="true">
+                <use href="#i-instagram" /></svg
+              >Instagram</a
+            ><a
+              href="https://www.tiktok.com/@terapiasgaloivas?_r=1&amp;_t=ZS-9C8TXKuUyDk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social"
+              aria-label="TikTok"
+              ><svg class="icon brand" aria-hidden="true">
+                <use href="#i-tiktok" /></svg
+              >TikTok</a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="contacto">
+        <div class="wrap split">
+          <div>
+            <div class="tag">Ubicación y contacto</div>
+            <h2>Encuentra tu espacio de bienestar.</h2>
+            <p>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-map-pin" />
+              </svg>
+              Pénjamo de Florencia, San Carlos, Alajuela, Costa Rica.
+            </p>
+            <a href="tel:+50661254101"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-phone" />
+              </svg>
+              +506 6125 4101</a
+            >
+            <p>
+              Lunes a sábado, de 8:00 a. m. a 11:00 a. m. y de 1:00 p. m. a 5:00 p. m. Domingo cerrado.<br /><strong
+                >Atención exclusivamente con cita previa.</strong
+              >
+            </p>
+            <a
+              href="https://wa.me/50661254101?text=%C2%A1Hola%21%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Terapias%20Alternativas%20Galoivas."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+              ><svg class="icon brand" aria-hidden="true">
+                <use href="#i-whatsapp" /></svg
+              >Contactar por WhatsApp</a
+            >
+          </div>
+          <div class="directions">
+            <h3>¿Cómo llegar?</h3>
+            <p>Selecciona tu aplicación de navegación favorita.</p>
+            <a
+              href="https://maps.app.goo.gl/BSVEzc8g2RtRDtsL7?g_st=ic"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn outline"
+              ><svg class="icon" aria-hidden="true"><use href="#i-map" /></svg
+              >Llegar con Google Maps</a
+            >
+            <a
+              href="https://waze.com/ul/hd1gfveezw"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn outline"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-navigation" /></svg
+              >Llegar con Waze</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap center">
+        <img
+          loading="lazy"
+          width="1088"
+          height="1125"
+          src="assets/images/logo.webp"
+          alt="Terapias Alternativas Galoivas"
+        />
+        <div class="title">Terapias Alternativas Galoivas</div>
+        <div class="script">Terapias que transforman.</div>
+        <p>
+          Pénjamo de Florencia, San Carlos, Alajuela, Costa Rica.<br /><a
+            href="https://wa.me/50661254101?text=%C2%A1Hola%21%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Terapias%20Alternativas%20Galoivas."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="phone"
+            >WhatsApp: +506 6125 4101</a
+          ><br />Atención exclusivamente con cita previa.
+        </p>
+        <a
+          href="https://www.facebook.com/share/1H1quLmJ1R/?mibextid=wwXIfr"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social"
+          aria-label="Facebook"
+          ><svg class="icon brand" aria-hidden="true">
+            <use href="#i-facebook" /></svg></a
+        ><a
+          href="https://www.instagram.com/terapiasalternativasgaloivas?cnvx=NmhscWpybHp6cjVs&amp;utm_source=qr"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social"
+          aria-label="Instagram"
+          ><svg class="icon brand" aria-hidden="true">
+            <use href="#i-instagram" /></svg></a
+        ><a
+          href="https://www.tiktok.com/@terapiasgaloivas?_r=1&amp;_t=ZS-9C8TXKuUyDk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social"
+          aria-label="TikTok"
+          ><svg class="icon brand" aria-hidden="true">
+            <use href="#i-tiktok" /></svg
+        ></a>
+        <p>
+          <a href="#inicio"
+            >Regresar al inicio
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-up" /></svg
+          ></a>
+        </p>
+        <small
+          >© <span id="year">2026</span> Terapias Alternativas Galoivas. Todos
+          los derechos reservados.</small
+        >
+      </div>
+    </footer>
+    <a
+      href="https://wa.me/50661254101?text=%C2%A1Hola%21%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Terapias%20Alternativas%20Galoivas."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float"
+      aria-label="Consultar por WhatsApp"
+      ><svg class="icon brand" aria-hidden="true">
+        <use href="#i-whatsapp" /></svg
+    ></a>
+  </body>
+</html>
